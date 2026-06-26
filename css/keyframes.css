@@ -1,0 +1,63 @@
+/* ====== Honda Powersports — keyframes portados ====== */
+/* Easing de marca para transiciones largas */
+:root{ --ease-honda: cubic-bezier(.24,.02,.19,1.01); --swiper-theme-color:#de1c21; }
+
+/* --- Marquees infinitos (logos / texto). El JS clona el contenido
+   3-4 veces y calcula duration por ancho; aquí van las variantes RTL/LTR --- */
+@keyframes marquee   { 0%{transform:translate(120vw)}   to{transform:translate(-100%)} }
+@keyframes marquee2  { 0%{transform:translate(4000px)}  to{transform:translate(-100%)} }
+@keyframes marquee3  { 0%{transform:translate(2080px)}  to{transform:translate(-100%)} }
+@keyframes marquee4  { 0%{transform:translate(2700px)}  to{transform:translate(-100%)} }
+@keyframes marquee2ltr{0%{transform:translate(-100%)}   to{transform:translate(150vw)} }
+@keyframes marquee3ltr{0%{transform:translate(-100%)}   to{transform:translate(4080px)} }
+@keyframes marquee4ltr{0%{transform:translate(-100%)}   to{transform:translate(2700px)} }
+@keyframes animation-logo-marquee{0%{transform:translate(0)} to{transform:translate(-100%)} }
+
+/* Banda de texto continua usada en bloques editoriales */
+@keyframes right-to-left{0%{transform:translate3d(100%,0,0)}  to{transform:translate3d(-100%,0,0)} }
+@keyframes text-to-right{0%{transform:translate3d(-100%,0,0)} to{transform:translate3d(100%,0,0)} }
+
+/* Flechas de botones en hover (CTA 'ver más' / descarga) */
+@keyframes ani-arrow-03{0%{transform:translate(0)} 70%{transform:translate(26px)}  to{transform:translate(22px)} }   /* hacia la derecha */
+@keyframes ani-arrow-04{0%{transform:translate(0)} 70%{transform:translate(-26px)} to{transform:translate(-22px)} }  /* hacia la izquierda */
+@keyframes ani-download{0%{transform:translateY(-26px)} 70%{transform:translateY(2px)} to{transform:translateY(0)} } /* icono descarga cae */
+@keyframes ani-opacity {0%{opacity:0} 99%{opacity:0} to{opacity:1} }                                            /* flash al final */
+
+/* Reveals de entrada (equivalentes a is-inview) */
+@keyframes fade-in        {0%{opacity:0} to{opacity:1} }
+@keyframes fade-out       {0%{opacity:1} to{opacity:0} }
+@keyframes opacity        {0%{opacity:0} to{opacity:1} }
+@keyframes translate-top-8{0%{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+@keyframes slide-top      {0%{transform:translateY(24px);opacity:0} 75%{opacity:1} to{transform:translateY(0)} }
+@keyframes identifier     {0%{transform:translateY(50px);opacity:0} to{transform:translateY(0);opacity:1} } /* títulos que suben */
+@keyframes slider-moving  {0%{transform:translate(-100%);opacity:0} 70%{opacity:1} to{transform:translate(0);opacity:1} }
+
+/* Spinners / loaders */
+@keyframes spin { 0%{transform:rotate(0)} to{transform:rotate(360deg)} }
+@keyframes l13  { to{transform:rotate(1turn)} }
+@keyframes spin1{ 0%{transform:rotate(0)} to{transform:rotate(360deg)} }
+@keyframes spin2{ 0%{transform:rotate(0)} to{transform:rotate(-360deg)} }
+@keyframes swiper-preloader-spin{0%{transform:rotate(0)} to{transform:rotate(360deg)} }
+
+/* Microinteracciones */
+@keyframes shimmer{ to{transform:translate(100%)} }                 /* barrido de skeleton/loading */
+@keyframes shrug  { 0%{bottom:0} 50%{bottom:10px} to{bottom:0} }    /* bote del indicador scroll-down */
+@keyframes shrug2 { 0%{bottom:0} 50%{bottom:6px}  to{bottom:0} }
+@keyframes animation-scroll-down{0%{transform:translate(60px)} to{transform:translate(-60px)} }
+
+/* ====== Clases utilitarias ====== */
+.marquee-animation{ display:inline-block; white-space:nowrap; will-change:transform;
+  animation:marquee 20s linear infinite; }
+.marquee-animation.animation-ltr{ animation-name:marquee2ltr; }
+.animation-paused-state{ animation-play-state:paused; }   /* lo togglea el botón play/pause */
+
+.btn .icon-arrow{ transition:transform .35s var(--ease-honda); }
+.btn:hover .icon-arrow{ animation:ani-arrow-03 .4s var(--ease-honda) forwards; }
+
+.reveal{ opacity:0; }
+.reveal.is-inview{ animation:identifier .8s var(--ease-honda) forwards; }   /* sube + aparece */
+.reveal--fade.is-inview{ animation:fade-in .6s ease forwards; }
+.reveal--top8.is-inview{ animation:translate-top-8 .5s var(--ease-honda) forwards; }
+
+.loader{ animation:spin 1s linear infinite; }
+.scroll-down-indicator{ animation:shrug 1.6s ease-in-out infinite; }

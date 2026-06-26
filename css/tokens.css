@@ -1,0 +1,90 @@
+:root {
+  /* ===================================================================
+     HONDA POWERSPORTS — DESIGN TOKENS (semánticos)
+     Origen: powersports.honda.com / styles.css (v-292026040447)
+     =================================================================== */
+
+  /* --- Marca / Acento (ROJO HONDA) ------------------------------- */
+  --brand:            #de1c21; /* Honda --primary-100 (swiper-theme) */
+  --brand-strong:     #cd191e; /* Honda --red-400 */
+  --brand-alt:        #ce1d29; /* Honda --red-300 */
+
+  /* --- Base oscura / Tinta --------------------------------------- */
+  --ink:              #222222; /* Honda --black (rgba(34,34,34))  */
+  --ink-pure:         #000000; /* Honda --dark-black              */
+  --ink-soft:         #272525; /* Honda --gray-700               */
+  --ink-softer:       #3c3838; /* Honda --gray-1100              */
+  --surface-dark:     #1b1b1b; /* Honda --gray-800               */
+  --surface-dark-alt: #292a2b; /* Honda --slate-900              */
+
+  /* --- Scrim (velos sobre imagen, base 34,34,34) ----------------- */
+  --scrim-0:  rgba(34, 34, 34, 0);
+  --scrim-30: rgba(34, 34, 34, .3);
+  --scrim-50: rgba(34, 34, 34, .5);
+  --scrim-60: rgba(34, 34, 34, .6);
+  --scrim-70: rgba(34, 34, 34, .7);
+  --scrim-90: rgba(34, 34, 34, .9);
+
+  /* --- Superficies claras (grises tibios) ------------------------ */
+  --surface:          #ffffff; /* Honda --white                  */
+  --surface-subtle:   #faf8f8; /* Honda --gray-100               */
+  --surface-muted:    #f7f7f7; /* Honda --gray-900 (= bg-form)   */
+  --surface-100:      #f5f5f5; /* Honda --gray-200               */
+  --surface-200:      #f0f0f0; /* Honda --gray-250               */
+  --surface-300:      #ececec; /* Honda --gray-750               */
+  --bg-form:          var(--surface-muted);
+
+  /* --- Bordes / Divisores ---------------------------------------- */
+  --border:           #e6e6e6; /* Honda --gray-300               */
+  --border-warm:      #e6e6e1; /* Honda --gray-350               */
+  --border-strong:    #dbdbdb; /* Honda --gray-1200              */
+  --border-cool:      #bfcacc; /* Honda --gray-1400              */
+
+  /* --- Texto secundario / Muted ---------------------------------- */
+  --text-muted:       #707070; /* Honda --gray-650               */
+  --text-muted-alt:   #7b7b78; /* Honda --slate-700              */
+  --text-faint:       #949494; /* Honda --gray-550               */
+  --text-disabled:    #a19f9f; /* Honda --gray-400               */
+  --text-placeholder: #9b9b9b; /* Honda --gray-1300              */
+
+  /* --- Acentos secundarios (uso marginal) ------------------------ */
+  --accent-success:   #169d13; /* Honda --green-950              */
+  --accent-green:     #6da046; /* Honda --green-960              */
+  --accent-lime:      #7aa31b; /* Honda --green-1100             */
+  --accent-warning:   #f3bd00; /* Honda --yellow-100             */
+  --accent-amber:     #d77c14; /* Honda --yellow-200             */
+  --accent-navy:      #2d3b59; /* Honda --blue-300               */
+  --accent-brown:     #8d7b67; /* Honda --brown-900              */
+
+  /* --- Paletas por categoría de vehículo (fondos pastel) --------- */
+  --cat-track-1: #f1eae4; --cat-track-2: #efe4d6; --cat-track-3: #e4d5c4; --cat-track-4: #e4c8a8;
+  --cat-forest-1:#e6e6e1; --cat-forest-2:#e9ebde; --cat-forest-3:#dcdfc9; --cat-forest-4:#c4c7b3;
+  --cat-sand-1:  #f3ede0; --cat-sand-2:  #eedfc9; --cat-sand-3:  #f5dbbc;
+  --cat-sky-1:   #e7eeef; --cat-sky-2:   #dae4e5; --cat-sky-3:   #dbeced; --cat-sky-4:   #cddfe1;
+  --cat-dirt-1:  #e8e2de; --cat-dirt-2:  #d7c2b7; --cat-dirt-3:  #c9ad9f; --cat-dirt-4:  #b5998f;
+  --cat-road-1:  #f2f1f1; --cat-road-2:  #e6e6e6; --cat-road-3:  #dadada; --cat-road-4:  #cecece;
+
+  /* --- Sombras (literales con tinte firma #27252514 = rgba(39,37,37,.08)) */
+  --shadow-sm:  0 4px 16px -4px #27252514;
+  --shadow-md:  0 8px 16px -4px #27252514;
+  --shadow-glow-brand: 0 0 4px 1px var(--brand);
+  --shadow-soft: 0 0 10px #0000004d;
+
+  /* --- Radio (no tokenizado en Honda; 4px domina) ---------------- */
+  --radius-sm:   .125rem; /* 2px  */
+  --radius:      4px;     /* default Honda (194 usos) */
+  --radius-md:   8px;
+  --radius-lg:   20px;
+  --radius-pill: 9999px;
+  --radius-full: 50%;
+
+  /* --- Layout / Estructura --------------------------------------- */
+  --header-height:     66px;
+  --header-top-height: 0px;
+
+  /* --- Carrusel (Swiper) ----------------------------------------- */
+  --swiper-theme-color: var(--brand);
+  --swiper-navigation-size: 23px;
+  --swiper-pagination-bottom: 10px;
+  --swiper-bullet-gap: 10px;
+}

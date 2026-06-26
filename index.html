@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MERIDIAN — Powersports</title>
+  <meta name="description" content="Demo de motion/scroll construido a partir de un teardown del frontend de Honda Powersports. Lenis + Figtree + tokens." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/keyframes.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark">MERIDIAN<span class="dot">.</span></a>
+      <nav class="nav">
+        <a href="#segments">Modelos</a>
+        <a href="#editorial">Racing</a>
+        <a href="#stats">Tecnología</a>
+        <a href="#showcase">Comunidad</a>
+      </nav>
+      <a href="#cta" class="btn btn--brand btn--sm">Cotizar</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <img src="assets/img/hero-sport.jpg" alt="" />
+        <div class="hero__scrim"></div>
+        <div class="hero__scrim hero__scrim--bottom"></div>
+      </div>
+      <div class="container hero__content">
+        <p class="eyebrow reveal reveal--fade">2026 LINEUP / SPORT</p>
+        <h1 class="hero__title">
+          <span class="reveal" style="--d:.05s">Domina</span>
+          <span class="reveal" style="--d:.15s">el camino<span class="brand-dot">.</span></span>
+        </h1>
+        <p class="hero__sub reveal reveal--top8" style="--d:.3s">
+          Ingeniería de competición, lista para la calle. Cuatro segmentos, una sola obsesión: el control.
+        </p>
+        <div class="hero__cta reveal reveal--top8" style="--d:.4s">
+          <a href="#segments" class="btn btn--brand">Ver la gama <i class="arr">→</i></a>
+          <a href="#editorial" class="btn btn--ghost">Mundo Racing</a>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">
+        <span class="scroll-cue__label">SCROLL</span>
+        <span class="scroll-cue__line"><span class="scroll-down-indicator">↓</span></span>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <section class="marquee-band" aria-hidden="true">
+      <div class="marquee" data-marquee>
+        <span class="marquee__item">Velocidad — Control — Adrenalina — Precisión — </span>
+      </div>
+    </section>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="statement container">
+      <p class="statement__text reveal">
+        No fabricamos máquinas. Construimos la <em>distancia</em> entre tú y el horizonte.
+      </p>
+    </section>
+
+    <!-- ============ SEGMENTS GRID ============ -->
+    <section class="segments" id="segments">
+      <div class="container segments__head">
+        <p class="eyebrow reveal reveal--fade">04 / SEGMENTOS</p>
+        <h2 class="section-title reveal">Elige tu terreno</h2>
+      </div>
+      <div class="container seg-grid">
+        <a href="#" class="seg-card reveal" style="--d:0s">
+          <div class="seg-card__media"><img src="assets/img/cat-sport.jpg" alt="Sport" /></div>
+          <div class="seg-card__body"><span class="seg-card__num">01</span><h3>Sport</h3><i class="arr">→</i></div>
+        </a>
+        <a href="#" class="seg-card reveal" style="--d:.08s">
+          <div class="seg-card__media"><img src="assets/img/cat-adventure.jpg" alt="Adventure" /></div>
+          <div class="seg-card__body"><span class="seg-card__num">02</span><h3>Adventure</h3><i class="arr">→</i></div>
+        </a>
+        <a href="#" class="seg-card reveal" style="--d:.16s">
+          <div class="seg-card__media"><img src="assets/img/cat-offroad.jpg" alt="Off-Road" /></div>
+          <div class="seg-card__body"><span class="seg-card__num">03</span><h3>Off-Road</h3><i class="arr">→</i></div>
+        </a>
+        <a href="#" class="seg-card reveal" style="--d:.24s">
+          <div class="seg-card__media"><img src="assets/img/cat-sxs.jpg" alt="Side-by-Side" /></div>
+          <div class="seg-card__body"><span class="seg-card__num">04</span><h3>Side-by-Side</h3><i class="arr">→</i></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ EDITORIAL PARALLAX ============ -->
+    <section class="editorial" id="editorial">
+      <div class="editorial__bg" data-parallax>
+        <img src="assets/img/editorial-racing.jpg" alt="" />
+      </div>
+      <div class="editorial__scrim"></div>
+      <div class="container editorial__content">
+        <p class="eyebrow reveal reveal--fade">NACIDO EN LA PISTA</p>
+        <h2 class="editorial__title reveal">Cada curva es un<br/>examen.</h2>
+        <p class="editorial__cap reveal reveal--top8">CRF450R · Campeonato Nacional · 2026</p>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats container" id="stats">
+      <div class="stat reveal" style="--d:0s">
+        <span class="stat__num" data-count="39">0</span>
+        <span class="stat__label">Modelos en gama</span>
+      </div>
+      <div class="stat reveal" style="--d:.1s">
+        <span class="stat__num" data-count="3" data-suffix=".1s">0</span>
+        <span class="stat__label">0–100 km/h</span>
+      </div>
+      <div class="stat reveal" style="--d:.2s">
+        <span class="stat__num" data-count="214" data-suffix=" cv">0</span>
+        <span class="stat__label">Potencia máxima</span>
+      </div>
+      <div class="stat reveal" style="--d:.3s">
+        <span class="stat__num" data-count="16">0</span>
+        <span class="stat__label">Pistas oficiales</span>
+      </div>
+    </section>
+
+    <!-- ============ SHOWCASE TILES ============ -->
+    <section class="showcase" id="showcase">
+      <div class="container segments__head">
+        <p class="eyebrow reveal reveal--fade">#RIDEMERIDIAN</p>
+        <h2 class="section-title reveal">Desde la comunidad</h2>
+      </div>
+      <div class="container tile-grid">
+        <figure class="tile reveal" style="--d:0s"><img src="assets/img/tile-1.jpg" alt="" /></figure>
+        <figure class="tile tile--tall reveal" style="--d:.06s"><img src="assets/img/tile-8.jpg" alt="" /></figure>
+        <figure class="tile reveal" style="--d:.12s"><img src="assets/img/tile-3.jpg" alt="" /></figure>
+        <figure class="tile reveal" style="--d:.18s"><img src="assets/img/tile-6.jpg" alt="" /></figure>
+        <figure class="tile reveal" style="--d:.24s"><img src="assets/img/tile-7.jpg" alt="" /></figure>
+        <figure class="tile tile--tall reveal" style="--d:.3s"><img src="assets/img/tile-10.jpg" alt="" /></figure>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" id="cta">
+      <div class="container cta-band__inner reveal">
+        <h2 class="cta-band__title">¿Listo para rodar?</h2>
+        <p class="cta-band__sub">Agenda una prueba de manejo en tu sucursal más cercana.</p>
+        <a href="#" class="btn btn--brand btn--lg">Reservar test ride <i class="arr">→</i></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__wordmark">MERIDIAN</div>
+      <div class="footer__cols">
+        <div><h4>Modelos</h4><a href="#">Sport</a><a href="#">Adventure</a><a href="#">Off-Road</a><a href="#">Side-by-Side</a></div>
+        <div><h4>Soporte</h4><a href="#">Concesionarios</a><a href="#">Garantía</a><a href="#">Manuales</a></div>
+        <div><h4>Compañía</h4><a href="#">Nosotros</a><a href="#">Racing</a><a href="#">Prensa</a></div>
+      </div>
+      <p class="footer__colophon">
+        Demo de motion construido desde un teardown del frontend de Honda Powersports ·
+        Lenis · Figtree · Share Tech Mono · 2026
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
