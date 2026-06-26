@@ -2,7 +2,7 @@
 
 Landing de una marca ficticia de motos, construida para **demostrar el *feel* de movimiento** de [powersports.honda.com](https://powersports.honda.com/) reconstruido desde cero. Es la aplicación práctica del [teardown de su frontend](../honda-teardown).
 
-**🔗 En vivo:** _(GitHub Pages — ver abajo)_
+**🔗 En vivo:** https://maosbike.github.io/meridian-powersports-demo/
 
 ## Qué demuestra
 - **Smooth-scroll con Lenis** (`lerp 0.1`, igual que el Locomotive Scroll de Honda).
